@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+build/
+dist/
+*.egg-info/
+
+# Generated locally from the installed SDK / official help
+docs/api/
+docs/api-manifest.json
+docs/api-manifest.json.tmp

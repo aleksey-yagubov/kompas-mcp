@@ -1,0 +1,9 @@
+[project]
+name = "kompas-mcp"
+version = "0.1.0"
+description = "Dependency-free stdio MCP for native Linux KOMPAS KsAPI"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+kompas-mcp = "kompas_mcp.__main__:main"
